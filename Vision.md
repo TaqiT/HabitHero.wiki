@@ -1,0 +1,4 @@
+Marketing Slogan:
+"Reward yourself with staying consistent"
+Pitch:
+"Have you ever wanted to improve your life by implementing better habits? Our universal app will allow you to start tracking your habits easier than ever. Users can input any activity that they want to complete more often such as eating healthier, working out, or waking up on time.  The user will assign a point value to each activity and get the points when they complete it. You may think this will be boring or repetetive and unmotivating to keep up, however that is why our app has added a shop in which the user can spend earned points on  activities to reward themselves such as being able to sleep in, eating a sweet desert or playing a video game. Our app is fully customizable to make sure all users have an easy and rewarding experience. "
