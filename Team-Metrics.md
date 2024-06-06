@@ -7,6 +7,8 @@ Burn down chart and team happiness chart from week 10 May 27 - June 2, 2024
 
 **Approved by Scrum Master: Benjamin Boardman**
 Burndown chart and team happiness chart from week 8 May 20, 2024 - May 26, 2024
+
+
 ![image](https://github.com/TaqiT/HabitHero/assets/64516913/8ee9b04b-53fe-40b9-bcd0-c5ed7ca127b0)
 
 
