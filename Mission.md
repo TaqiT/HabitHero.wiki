@@ -1,0 +1,2 @@
+"Our mission statement as group 6 is to stay relentless in the pursuit of excellence and innovation. United in diversity, from different backgrounds and passions, we will tackle this project with unwavering tenacity and dedication. We'll learn from our setbacks and continuously raise the bar on our project striving for perfection. Through trust, transparency, and adaptability, we empower each team member to contribute their unique skills, propelling us toward unparalleled success."
+Vruj Patel, Leo Thomas, Evan Toomey, Taqi Tahmid
