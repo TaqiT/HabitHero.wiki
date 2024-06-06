@@ -1,20 +1,21 @@
 Scrum Master Approval: **Ben Boardman**
 
-![Screenshot_from_2024-06-02_21-21-04](uploads/bff8827e50f0165c16b84e2b26a39d81/Screenshot_from_2024-06-02_21-21-04.png)![Screenshot_from_2024-06-02_21-21-34](uploads/f5d9316f06bdb418838c698172597d17/Screenshot_from_2024-06-02_21-21-34.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/0ec39514-b46a-4b01-a5dd-a7a81fac0128)
+
 
 Burn down chart and team happiness chart from week 10 May 27 - June 2, 2024
 
 **Approved by Scrum Master: Benjamin Boardman**
 Burndown chart and team happiness chart from week 8 May 20, 2024 - May 26, 2024
-![Screenshot_from_2024-05-27_21-34-22](uploads/0b77b1096f9d121a2192ac900733d294/Screenshot_from_2024-05-27_21-34-22.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/8ee9b04b-53fe-40b9-bcd0-c5ed7ca127b0)
+
 
 
 
 **Approved by Scrum Master: Benjamin Boardman**
 
 Burn donw chart and team happiness chart from week 7 May 13, 2024- May 19, 2024 
-![Screenshot_from_2024-05-20_22-23-13](uploads/a7b194f3f20646047a25416228ec3633/Screenshot_from_2024-05-20_22-23-13.png)
-
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/e68a7052-c1e7-4729-ad4e-1c28902e9544)
 
 
 
@@ -22,49 +23,41 @@ Burn donw chart and team happiness chart from week 7 May 13, 2024- May 19, 2024
 **Approved by Scrum Master: Benjamin Boardman**
 
 Burn down chart and Team Happiness Chart from Week 6 May 6, 2024 - May 12, 2024 
-![Screenshot_from_2024-05-13_22-59-43](uploads/5924ac96be008ecf8ef56e3662b48f23/Screenshot_from_2024-05-13_22-59-43.png)
-
-
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/fb36d863-4595-430f-b2ea-96164eca9914)
 
 
 
 
 Burn down chart and Team Happiness Chart from Sprint 4 week 1 April 22 - April 28 
-![Screenshot_from_2024-04-29_23-21-24](uploads/c4f10ec8f18409d3093c398675f22b91/Screenshot_from_2024-04-29_23-21-24.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/1099f962-71bb-49d3-9122-fac53dff8564)
 
-![Screenshot_from_2024-04-29_23-22-57](uploads/e4ef16a8a22639e6289bc27e0c0e9950/Screenshot_from_2024-04-29_23-22-57.png)
-
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/44d1a2af-800a-4693-b171-6a0108f82d24)
 
 Signed: Raj Ray Chaudhury
 
 Burn down chart from Mar 3 to Mar 11
 
-![Screenshot_from_2024-03-11_23-40-35](uploads/8ea38b12d5768453200390a4e3925850/Screenshot_from_2024-03-11_23-40-35.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/b23f7abd-25e1-44cd-b58b-8e35d71dc3a5)
 
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/c4a889fd-fd18-46a0-93c0-04ee97fa487e)
 
-
-
-![Screenshot_from_2024-03-04_23-20-43](uploads/b222caa4581662a4e10b7079ea0ed29e/Screenshot_from_2024-03-04_23-20-43.png)
 
 Burn down chart from Feb 25 to Mar 3
 
 
-
-
-![Screenshot_from_2024-02-25_23-45-38](uploads/5e43c01ee748591efc5014b7e58e2431/Screenshot_from_2024-02-25_23-45-38.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/76814ad1-cb66-4ad0-bf58-5477a848f02f)
 
 Burn down chart from week Feb 18 to Feb 25
 
 
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/f2fbc9c7-a021-4b22-bb06-9d1abe3268c8)
 
-
-![Screenshot_from_2024-04-05_14-39-32](uploads/e35beceb6411e601f7c9388a0e6cb2b0/Screenshot_from_2024-04-05_14-39-32.png)
 
 Burn down chart from April 1- April 21 
 ***-------------------------------------------------------------------------------------------------***
 
 
-![Screenshot_from_2024-05-06_22-30-47](uploads/d8871556aa844b766c0d9ff2ab585add/Screenshot_from_2024-05-06_22-30-47.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/7e5d2a6a-541c-4165-af94-b5bfe4334951)
 
 Burn down chart and Team Happiness Chart for Sprint 5 April 29 to May 5th 2024
 **Signed by Scrum Master**: Benjamin Boardman
@@ -72,24 +65,23 @@ Burn down chart and Team Happiness Chart for Sprint 5 April 29 to May 5th 2024
 
 
 
-
-![Screenshot_from_2024-04-15_23-11-20](uploads/32faf5b504df879bdc830eeb9466d1d7/Screenshot_from_2024-04-15_23-11-20.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/309d4d89-de19-4ee6-bb9e-c47120963674)
 
 ***Burn down chart for week 2 of the 1st sprint from April 7- 14***
 
 
 
 
-![Screenshot_from_2024-04-15_23-25-35](uploads/4bf0b707d144695293cc688d54064b2b/Screenshot_from_2024-04-15_23-25-35.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/7c575a2f-39b7-48ff-8f6d-1b2fe376610b)
 
 ***Team Happiness Rating for week 2 of the 1st Sprint from April 7- 14***
 
-![Screenshot_from_2024-04-22_00-04-23](uploads/49f4b871972806402df322643ea1c95a/Screenshot_from_2024-04-22_00-04-23.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/5346bd16-d252-45cb-b5c5-8a66a1d9c362)
 
 ***Team Happiness Rating for week 3 of the 3rd Sprint from April 15 - 21, 2024 ***
 
 
-![Screenshot_from_2024-04-22_19-58-27](uploads/25fa4227398a16a93b820dc8ebcfa5f9/Screenshot_from_2024-04-22_19-58-27.png)
+![image](https://github.com/TaqiT/HabitHero/assets/64516913/e50dbd20-1744-47a3-aa55-8b1a333ae808)
 
 Burn down chart for week 3 of the 1st sprint from April 15 - April 21, 2024
 
